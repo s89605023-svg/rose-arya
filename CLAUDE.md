@@ -17,6 +17,10 @@ GitHub `main` is connected to the Vercel project `rose-arya-skills`, so **every 
 - No earning/income promises, no fake timers, slot counters or fake reviews (Instagram/Meta policy).
 - WhatsApp number: 919289106845 (in the `<script>` at the bottom, `NUM`).
 - Keep it mobile-first (max-width 480px layout).
+- Goal of the page: sell courses (not 1:1 mentorship). Main CTA = "Get course details" on WhatsApp.
+- Section order: Hero → About (short) → Courses (4 small cards) → Reviews (auto-scrolling video cards) → CTA form (always last). No FAQ.
+- Style: Apple-like — white / #f5f5f7 backgrounds, #1d1d1f text, one blue accent #0071e3, light animations only (no 3D / heavy effects).
+- Keep the CTA form short: name, WhatsApp number, course choice, optional "I am a".
 
 ## Files
 - `index.html` – the page
